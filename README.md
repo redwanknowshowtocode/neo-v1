@@ -1,6 +1,6 @@
 # neo-v1 hackpad
 <div align="center">
-  neo-v1 is an micropad created for the Stardance Challenge it has a 3x3matrix, two rotary knobs, and a LCD. The microcontroller is an XIAO-RP2040 the firmware is QMK.
+  neo-v1 is an macropad structured at a 3x3matrix, two rotary knobs, and a LCD. The microcontroller is an XIAO-RP2040 the firmware is QMK.
 </div>
 
 <div align="center">
